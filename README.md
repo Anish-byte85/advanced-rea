@@ -153,17 +153,8 @@ node extensions/rea-lab/bin/rea-lab.mjs gen-test --url http://localhost:3000 --o
 | `PLAYWRIGHT_MISSING` | deps absent | `npm i playwright-core` + `npx playwright-core install chromium --no-shell` |
 | Emulator slow in CI/cloud | no `/dev/kvm` | expected on VMs without nested virt; use a real device or KVM host |
 
-## 6. Push this repository
 
-The repo is push-ready (upstream core + `extensions/rea-lab/` + the two root docs):
-
-```bash
-bash push-to-github.sh   # commits everything and pushes to your GitHub remote
-```
-
-Default remote: `https://github.com/Anish-byte85/advanced-rea.git` (edit the script to change it).
-
-## 7. Legal & safety
+## 6. Legal & safety
 
 - Upstream REA is MIT-licensed — see `LICENSE` and `THIRD_PARTY_NOTICES.md`.
 - Upstream governance docs (contributing, security policy, changelog, agents guide) are archived under `docs/readme/upstream-governance/`.
