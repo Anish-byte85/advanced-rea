@@ -1,0 +1,34 @@
+{
+  "ok": true,
+  "db": "examples/test-app.db",
+  "tableCount": 2,
+  "tables": {
+    "users": {
+      "rowCount": 1,
+      "columns": [
+        "id",
+        "name",
+        "email",
+        "created_at"
+      ]
+    },
+    "notes": {
+      "rowCount": 0,
+      "columns": [
+        "id",
+        "user_id",
+        "body",
+        "ts"
+      ]
+    }
+  },
+  "views": [],
+  "triggers": [],
+  "indexes": [
+    "idx_notes_user"
+  ],
+  "ddlDraft": "CREATE TABLE users (id INTEGER PRIMARY KEY, name TEXT, email TEXT UNIQUE, created_at TEXT);\n\nCREATE TABLE notes (id INTEGER PRIMARY KEY, user_id INTEGER REFERENCES users(id), body TEXT, ts INTEGER);",
+  "modelSkeleton": "// model: users (~1 rows)\nexport interface User {\n  id: number // INTEGER (pk)\n  name: string // TEXT\n  email: string // TEXT\n  createdAt: string // TEXT\n}\n\n// model: notes (~0 rows)\nexport interface Note {\n  id: number // INTEGER (pk)\n  userId: number // INTEGER\n  body: string // TEXT\n  ts: number // INTEGER\n}",
+  "sampleRowsIncluded": "excluded (set sampleRows:true)",
+  "provenance": "observation (read-only introspection via python3 sqlite3)"
+}

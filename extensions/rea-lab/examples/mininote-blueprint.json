@@ -1,0 +1,81 @@
+{
+  "ok": true,
+  "source": "http://127.0.0.1:8901",
+  "httpStatus": 200,
+  "capturedAt": "2026-11-23T02:25:27.715Z",
+  "meta": {
+    "title": "MiniNote — REA Preview-Loop Demo",
+    "description": null,
+    "ogTitle": null,
+    "viewport": "width=device-width, initial-scale=1.0",
+    "lang": "en",
+    "domNodes": 22
+  },
+  "design": {
+    "palette": [
+      {
+        "hex": "#e2e8f0",
+        "rgb": "rgb(226, 232, 240)",
+        "usage": 4
+      },
+      {
+        "hex": "#94a3b8",
+        "rgb": "rgb(148, 163, 184)",
+        "usage": 2
+      },
+      {
+        "hex": "#0b1120",
+        "rgb": "rgb(11, 17, 32)",
+        "usage": 2
+      },
+      {
+        "hex": "#0f1420",
+        "rgb": "rgb(15, 20, 32)",
+        "usage": 1
+      },
+      {
+        "hex": "#5eead4",
+        "rgb": "rgb(94, 234, 212)",
+        "usage": 1
+      },
+      {
+        "hex": "#06251f",
+        "rgb": "rgb(6, 37, 31)",
+        "usage": 1
+      }
+    ],
+    "fonts": [
+      {
+        "family": "Arial",
+        "usage": 4
+      },
+      {
+        "family": "system-ui, -apple-system, sans-serif",
+        "usage": 3
+      }
+    ]
+  },
+  "structure": {
+    "headings": [
+      {
+        "level": "H1",
+        "text": "MiniNote"
+      }
+    ],
+    "navLinks": [],
+    "buttons": [
+      "Add",
+      "Clear"
+    ],
+    "forms": [],
+    "images": []
+  },
+  "techSignals": [],
+  "screenshot": "examples/original-shot.png",
+  "provenance": "observation (rendered DOM + computed styles, viewport 1366x900)",
+  "limitations": [
+    "SPA client-rendered routes need per-route capture",
+    "iframe/canvas content not analyzed",
+    "palette is viewport-sampled, not exhaustive"
+  ]
+}

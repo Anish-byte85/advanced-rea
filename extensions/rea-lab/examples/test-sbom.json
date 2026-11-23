@@ -1,0 +1,44 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-11-23T02:41:00.211Z",
+    "tools": [
+      {
+        "vendor": "Advanced REA",
+        "name": "rea-lab",
+        "version": "0.4.0"
+      }
+    ],
+    "note": "components from Electron package.json (asar mode)"
+  },
+  "components": [
+    {
+      "type": "library",
+      "name": "electron",
+      "version": "^28.0.0",
+      "scope": "required",
+      "bom-ref": "urn:cdx:advanced-rea:d7a7f50af17aa2b2",
+      "properties": [
+        {
+          "name": "advanced-rea:source",
+          "value": "package.json"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "react",
+      "version": "^18.0.0",
+      "scope": "required",
+      "bom-ref": "urn:cdx:advanced-rea:7b39dfaf16e4edca",
+      "properties": [
+        {
+          "name": "advanced-rea:source",
+          "value": "package.json"
+        }
+      ]
+    }
+  ]
+}

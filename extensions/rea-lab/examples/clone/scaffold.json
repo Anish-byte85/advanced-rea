@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "scaffoldedFrom": "http://127.0.0.1:8901",
+  "kind": "web",
+  "out": "/home/user/rea/extensions/rea-lab/examples/clone",
+  "files": [
+    "index.html",
+    "tailwind.config.js"
+  ],
+  "blueprintSha256": "bb8597dbd21e18616a72ea66e1e9b4b3e32c5bd10657dc3517826d6b99e1c06d",
+  "nextSteps": [
+    "serve the folder (any static server)",
+    "run preview-check on it",
+    "implement behaviors from the blueprint's structure/forms/buttons"
+  ],
+  "provenance": "derived artifact (generated from blueprint observations)"
+}
